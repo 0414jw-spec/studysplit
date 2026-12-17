@@ -1,0 +1,36 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #182638;
+  background: #f3f5f8;
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #fff; border-bottom: 1px solid #dbe2ed; }
+nav, main { width: min(58rem, calc(100% - 2rem)); margin: auto; }
+nav { display: flex; align-items: center; gap: 1.2rem; padding: 0.9rem 0; }
+nav a { color: #184ba1; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.brand { margin-right: auto; font-size: 1.2rem; font-weight: 750; }
+main { padding-bottom: 3rem; }
+.hero { padding: 3rem 0 2rem; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.1; letter-spacing: -0.035em; }
+.hero p { max-width: 34rem; }
+.panel { background: white; border: 1px solid #dbe2ed; border-radius: 0.9rem; padding: clamp(1rem, 4vw, 1.8rem); margin-bottom: 1rem; }
+h2 { margin: 0 0 0.8rem; }
+label { display: grid; gap: 0.25rem; font-size: 0.92rem; font-weight: 600; }
+.budget { max-width: 14rem; margin-bottom: 0.8rem; }
+input, select, button { font: inherit; }
+input, select { min-width: 0; width: 100%; padding: 0.55rem; border: 1px solid #8998ae; border-radius: 0.4rem; background: #fff; color: inherit; }
+.subject { margin: 0 0 0.8rem; min-width: 0; border: 1px solid #d4deeb; border-radius: 0.55rem; }
+.fields { display: grid; grid-template-columns: 2fr 1fr 1.4fr auto; align-items: end; gap: 0.7rem; }
+button, .button { display: inline-block; border: 1px solid transparent; border-radius: 0.45rem; padding: 0.55rem 0.8rem; color: white; background: #174caa; text-decoration: none; cursor: pointer; font-weight: 650; }
+button:hover, .button:hover { background: #123b83; }
+.secondary { border-color: #c1d0e7; background: #edf3fd; color: #183c78; }
+.secondary:hover { background: #dce8fa; }
+button:disabled { opacity: 0.55; cursor: default; }
+.actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+#results { padding-left: 1.6rem; margin-bottom: 0; }
+#results li { padding: 0.45rem 0; border-top: 1px solid #dbe2ed; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid #235ebc; outline-offset: 3px; }
+@media (max-width: 620px) { .fields { grid-template-columns: 1fr; } .remove { justify-self: start; } .hero { padding-top: 2rem; } }

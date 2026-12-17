@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudySplit</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><nav aria-label="Main navigation">
+    <a class="brand" href="#home">StudySplit</a>
+    <a href="#planner">Planner</a><a href="#plan">My plan</a>
+  </nav></header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="title">
+      <h1>What should I study today?</h1>
+      <p>Split the time you have across your upcoming exams. Subjects with closer exams or more preparation left get more time.</p>
+      <a class="button" href="#planner">Make a plan</a>
+    </section>
+    <section id="planner" class="panel" aria-labelledby="planner-title">
+      <h2>Planner</h2>
+      <form id="planner-form">
+        <label class="budget">Minutes available today
+          <input id="minutes" type="number" min="1" max="1440" required value="180">
+        </label>
+        <div id="subjects"></div>
+        <div class="actions">
+          <button type="button" class="secondary" id="add">+ Add subject</button>
+          <button type="submit">Generate plan</button>
+        </div>
+      </form>
+    </section>
+    <section id="plan" class="panel" aria-labelledby="plan-title">
+      <h2 id="plan-title" tabindex="-1">My plan</h2>
+      <p id="status" role="status">Your study plan will appear here.</p>
+      <ol id="results"></ol>
+    </section>
+  </main>
+  <template id="subject-template">
+    <fieldset class="subject">
+      <legend>Subject</legend>
+      <div class="fields">
+        <label>Subject name<input name="subject" required maxlength="60" placeholder="e.g. Chemistry"></label>
+        <label>Days until exam<input name="days" type="number" min="0" max="365" required value="3"></label>
+        <label>Preparation<select name="preparation">
+          <option value="3">Just starting</option>
+          <option value="2" selected>In progress</option>
+          <option value="1">Ready to review</option>
+        </select></label>
+        <button class="secondary remove" type="button">Remove</button>
+      </div>
+    </fieldset>
+  </template>
+</body>
+</html>
